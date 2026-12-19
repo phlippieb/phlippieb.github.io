@@ -13,7 +13,7 @@ const items = (await getCollection('feed'))
 <Columns>
   {items.map((item) => 
     <Column>
-      <a href={"/feed/" + item.slug }>
+      <a href={"/feed/" + item.id }>
         <div class="post-preview">
           <h4>{item.data.title}</h4>
           
